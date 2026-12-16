@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Creator Guide shares practical advice for making videos and building a positive YouTube community.">
+  <title>Community: Building a Positive Creator Audience | Creator Guide</title>
+  <!-- Final-project criterion: shared external stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+  <!-- Final-project criterion: external JavaScript enhancement -->
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <!-- Implemented: semantic site header and shared navigation -->
+  <header class="site-header">
+    <div class="header-inner">
+      <p class="brand">Creator Guide <span>2026</span></p>
+      <nav class="main-nav" aria-label="Main navigation"><ul><li><a href="index.html">Home</a></li><li><a href="content.html">Great Content</a></li><li><a href="community.html" aria-current="page">Community</a></li></ul></nav>
+    </div>
+  </header>
+  <!-- Implemented: semantic main landmark and skip-link destination -->
+  <main id="main-content">
+
+    <article>
+      <section class="hero" aria-labelledby="page-heading">
+        <p class="eyebrow">People make the channel</p>
+        <h1 id="page-heading">Building a positive creator community</h1>
+        <p>A healthy community gives viewers a reason to participate, share ideas, and return. It starts with the way a creator treats people.</p>
+      </section>
+      <section class="panel gallery-intro">
+        <h2>Connection matters</h2>
+        <p>A YouTube community is more than a subscriber number. It is made up of people who choose to spend time with your videos and with one another. Creators can encourage that connection by asking genuine questions, responding to useful feedback, and making space for different opinions. A simple question at the end of a video can invite viewers to share their own experience or suggest a future topic.</p>
+        <p>Consistency also helps. Viewers appreciate knowing what kind of content to expect and when a new upload might arrive. Choose a schedule that fits your real life rather than promising more than you can comfortably make. If plans change, communicate clearly. Most importantly, model the behavior you want to see: be respectful, admit mistakes, and thank people who contribute constructively.</p>
+        <p>Creators should also set boundaries. Not every comment needs a reply, and harassment or spam does not have to remain visible. Clear community guidelines help viewers understand what is welcome and what will be removed.</p>
+      </section>
+      <section class="panel spaced-section">
+        <h2>Behind the scenes of creating</h2>
+        <p class="gallery-intro">These images represent common parts of the creator process, from planning and recording to editing and sharing work with others. Image links are served by Unsplash with responsive sizing and compression.</p>
+        <div class="gallery">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=800&q=78" alt="Person working at a laptop on a desk">
+            <figcaption>Planning ideas and organizing a workflow<span>Photo: <a href="https://unsplash.com/" target="_blank" rel="noopener noreferrer">Unsplash</a></span></figcaption>
+          </figure>
+          <figure>
+            <img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=800&q=78" alt="Microphone ready for a voice recording">
+            <figcaption>Recording clear audio<span>Photo: <a href="https://unsplash.com/" target="_blank" rel="noopener noreferrer">Unsplash</a></span></figcaption>
+          </figure>
+          <figure>
+            <img src="https://images.unsplash.com/photo-1536240478700-b869070f9279?auto=format&fit=crop&w=800&q=78" alt="Camera and equipment used for video production">
+            <figcaption>Capturing video footage<span>Photo: <a href="https://unsplash.com/" target="_blank" rel="noopener noreferrer">Unsplash</a></span></figcaption>
+          </figure>
+          <figure>
+            <img src="https://images.unsplash.com/photo-1492619375914-88005aa9e8fb?auto=format&fit=crop&w=800&q=78" alt="Video camera positioned for a recording">
+            <figcaption>Setting up a recording shot<span>Photo: <a href="https://unsplash.com/" target="_blank" rel="noopener noreferrer">Unsplash</a></span></figcaption>
+          </figure>
+          <figure>
+            <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=800&q=78" alt="Small group collaborating around a table">
+            <figcaption>Sharing feedback and collaborating<span>Photo: <a href="https://unsplash.com/" target="_blank" rel="noopener noreferrer">Unsplash</a></span></figcaption>
+          </figure>
+          <figure>
+            <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=800&q=78" alt="Team members discussing a project together">
+            <figcaption>Building ideas together<span>Photo: <a href="https://unsplash.com/" target="_blank" rel="noopener noreferrer">Unsplash</a></span></figcaption>
+          </figure>
+        </div>
+      </section>
+      <div class="topic-grid">
+        <section class="topic-card">
+          <h2>Set clear expectations</h2>
+          <p>Publish a short set of community rules. Explain that harassment, hate speech, spam, and sharing private information are not acceptable. Apply the rules consistently, including when a disagreement involves a popular viewer or a friend.</p>
+        </section>
+        <section class="topic-card">
+          <h2>Make participation easy</h2>
+          <p>Invite viewers to suggest topics, share their own projects, or answer a question related to the video. Recognize helpful contributions and avoid making people feel pressured to comment or subscribe.</p>
+        </section>
+      </div>
+
+      <!-- Final-project criterion: accessible form with associated labels and a client-side response. -->
+      <section class="panel spaced-section" aria-labelledby="suggestion-heading">
+        <h2 id="suggestion-heading">Suggest a community topic</h2>
+        <p>Use this example form to practice collecting a viewer suggestion. It does not send or store information on a server.</p>
+        <form id="suggestion-form">
+          <div class="form-field"><label for="suggestion-name">Your name or creator name</label><input id="suggestion-name" name="name" type="text" autocomplete="nickname" required></div>
+          <div class="form-field"><label for="suggestion-topic">What should the channel discuss?</label><input id="suggestion-topic" name="topic" type="text" maxlength="100" required></div>
+          <div class="form-field"><label for="suggestion-details">Why would this topic help viewers? (optional)</label><textarea id="suggestion-details" name="details" rows="4"></textarea></div>
+          <button class="action-button" type="submit">Submit topic suggestion</button>
+          <p id="form-response" class="form-response" role="status" aria-live="polite"></p>
+        </form>
+      </section>
+
+      <section class="panel spaced-section">
+        <h2>Community and safety resources</h2>
+        <ul class="resource-list">
+          <li><a href="https://support.google.com/youtube/answer/9288567" target="_blank" rel="noopener noreferrer">YouTube Community Guidelines</a> — rules for content and participation.</li>
+          <li><a href="https://support.google.com/youtube/answer/9483359" target="_blank" rel="noopener noreferrer">Manage comments</a> — moderation tools for creators.</li>
+          <li><a href="https://support.google.com/youtube/answer/2802268" target="_blank" rel="noopener noreferrer">Report inappropriate content</a> — how to flag harmful material.</li>
+        </ul>
+      </section>
+    </article>
+
+  </main>
+  <!-- Implemented: semantic footer landmark -->
+  <footer class="site-footer">
+    <p><strong>Creator Guide</strong> · A practical starting point for video creators</p>
+    <p>Created by John Sprague · <a href="#main-content">Back to top</a></p>
+  </footer>
+</body>
+</html>
